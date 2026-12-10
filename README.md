@@ -20,5 +20,5 @@ Target audience: Students, teachers and young workers in the Philippines, about 
 8. Contact (`pages/contact.html`) - Form with validation and hints
 9. Help & FAQ (`pages/help.html`) -  Six answered questions, tips for using the site, contact email
 
-[Visit the live website](LINK HERE)
+[Visit the live website]( https://edriangalang.github.io/EVERGREEN/)
 
